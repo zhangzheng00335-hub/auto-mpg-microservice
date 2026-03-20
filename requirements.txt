@@ -1,0 +1,6 @@
+flask
+torch
+pandas
+joblib
+scikit-learn
+gunicorn
